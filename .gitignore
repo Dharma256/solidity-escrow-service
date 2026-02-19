@@ -1,0 +1,15 @@
+# Hardhat
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Foundry
+cache
+out
+broadcast
+
+# OS
+.DS_Store

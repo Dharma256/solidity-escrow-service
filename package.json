@@ -1,0 +1,13 @@
+{
+  "name": "solidity-escrow-service",
+  "version": "1.0.0",
+  "description": "Solidity smart contract: solidity-escrow-service",
+  "scripts": {
+    "compile": "forge build",
+    "test": "forge test",
+    "deploy": "forge script script/Deploy.sol"
+  },
+  "dependencies": {
+    "openzeppelin": "^5.0.0"
+  }
+}
